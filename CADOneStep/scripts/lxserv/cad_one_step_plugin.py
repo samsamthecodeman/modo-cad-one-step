@@ -35,15 +35,9 @@ class ImportCAD(lxu.command.BasicCommand):
 
     def basic_Execute(self, msg, flags):
         global _busy
-        if self.dyna_IsSet(0):
-            filename = self.dyna_String(0)
-        else:
-            try:
-                filename = cad_one_step.choose_file()
-            except RuntimeError:
-                return
         _busy = True
         try:
+            filename = self.dyna_String(0) if self.dyna_IsSet(0) else cad_one_step.choose_file()
             result = cad_one_step.import_cad(filename)
             notice('CAD Import Complete', '{meshes} editable meshes; {quads} quads, {ngons} n-gons. No CAD source items.'.format(**result))
         except cad_one_step.ImportCancelled:

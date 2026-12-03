@@ -1,11 +1,13 @@
-# CAD One Step 0.2.0
+# CAD One Step 0.2.1
+
+**0.2.1 fix:** Corrects the file picker's missing argument error, distinguishes cancellation from setup errors, and fixes the panel separator text. Reinstall the updated kit and restart Modo.
 
 Free, offline CAD import for **Modo 17.1 on Windows x64**. Uses a bundled Open CASCADE/Gmsh engine and an experimental open-source SolidWorks reader. No Modo 801, Python installation, paid CAD plug-in, subscription or cloud conversion is required.
 
 **Downloads:**
-[Modo kit (.lpk)](https://github.com/samsamthecodeman/modo-cad-one-step/releases/latest/download/CADOneStep-0.2.0.lpk) |
-[Portable ZIP](https://github.com/samsamthecodeman/modo-cad-one-step/releases/latest/download/CADOneStep-0.2.0.zip) |
-[Source ZIP](https://github.com/samsamthecodeman/modo-cad-one-step/releases/latest/download/CADOneStep-0.2.0-source.zip)
+[Modo kit (.lpk)](https://github.com/samsamthecodeman/modo-cad-one-step/releases/latest/download/CADOneStep-0.2.1.lpk) |
+[Portable ZIP](https://github.com/samsamthecodeman/modo-cad-one-step/releases/latest/download/CADOneStep-0.2.1.zip) |
+[Source ZIP](https://github.com/samsamthecodeman/modo-cad-one-step/releases/latest/download/CADOneStep-0.2.1-source.zip)
 
 ## Contents
 
@@ -53,13 +55,13 @@ The kit includes an Open CASCADE/Gmsh engine and an experimental open-source Sol
 
 ### Option A: Install the .lpk file (recommended)
 
-1. Download `CADOneStep-0.2.0.lpk`.
+1. Download `CADOneStep-0.2.1.lpk`.
 2. Drag the file onto the Modo window.
 3. Restart Modo when Modo asks you to.
 
 ### Option B: Install manually from the ZIP file
 
-1. Download `CADOneStep-0.2.0.zip`.
+1. Download `CADOneStep-0.2.1.zip`.
 2. Extract the ZIP file.
 3. Copy the complete `CADOneStep` folder into `%APPDATA%\Luxology\Kits`.
    Copy the `engine` folder with it.
@@ -229,6 +231,7 @@ A separate GUI process ran the native panel and a full STEP import successfully.
 
 | Command | Purpose |
 | ------- | ------- |
+| `python verification/verify_file_dialog.py` | File-picker setup, import-button route, cancellation and error handling in the GUI host |
 | `python verification/verify.py` | Cleanup checks |
 | `python verification/verify_oss.py --frozen` | Bundled engine checks |
 | `python verification/verify_native_oss.py` | Modo integration checks |
@@ -244,7 +247,7 @@ Reports are in these folders:
 ## Build from source
 
 The kit includes `SOURCE.zip` and the license notices.
-`CADOneStep-0.2.0-source.zip` contains the application source, the vendored reader source, and the build scripts.
+`CADOneStep-0.2.1-source.zip` contains the application source, the vendored reader source, and the build scripts.
 For dependency versions, licenses, and source links, see [THIRD_PARTY.md](THIRD_PARTY.md).
 
 **Requirements:** Windows x64 and Python 3.13.4.

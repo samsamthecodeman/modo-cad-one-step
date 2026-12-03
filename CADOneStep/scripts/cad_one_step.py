@@ -38,8 +38,14 @@ def initialize():
 def choose_file():
     lx.eval('dialog.setup fileOpen')
     lx.eval('dialog.title {Import CAD as Quad/NGon Meshes}')
-    lx.eval('dialog.fileTypeCustom cad {CAD Models} {*.step;*.stp;*.sldprt;*.sldasm}')
-    lx.eval('dialog.open')
+    # The save-extension argument is required even for an open-file dialog.
+    lx.eval('dialog.fileTypeCustom cad {CAD Models} {*.step;*.stp;*.sldprt;*.sldasm} ""')
+    try:
+        lx.eval('dialog.open')
+    except RuntimeError as error:
+        if str(error) in ('bad result: RENDER_ABORTING', 'bad result: ABORT'):
+            raise ImportCancelled('CAD file selection cancelled') from None
+        raise
     return lx.eval('dialog.result ?')
 
 

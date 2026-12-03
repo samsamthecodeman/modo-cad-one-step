@@ -9,7 +9,7 @@ import xml.etree.ElementTree as ET
 from zipfile import ZipFile,ZIP_DEFLATED
 ROOT=Path(__file__).resolve().parent
 KIT=ROOT/'CADOneStep'
-VERSION='0.2.0'
+VERSION='0.2.1'
 LICENSES=KIT/'licenses';LICENSES.mkdir(exist_ok=True)
 shutil.copyfile(ROOT/'vendor/sld2step/LICENSE',ROOT/'LICENSE')
 shutil.copyfile(ROOT/'LICENSE',KIT/'LICENSE')
