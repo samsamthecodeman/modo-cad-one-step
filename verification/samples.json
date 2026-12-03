@@ -1,0 +1,12 @@
+[
+  {
+    "path": "screw.step",
+    "url": "https://raw.githubusercontent.com/Open-Cascade-SAS/OCCT/4dbfdcc448c0b3e565488afcd626c84483172db9/data/step/screw.step",
+    "sha256": "4b3649a4f5c4f05c7a06a402a91fe2fd7e3cba1615520fbd8c62a62610ad3e69"
+  },
+  {
+    "path": "solid.SLDPRT",
+    "url": "https://raw.githubusercontent.com/xarial/codestack/0cde3849a184cdbbface61238ef431a6ebb9d530/solidworks-api/geometry/precise-bounding-box/bbox-precision.SLDPRT",
+    "sha256": "78836b73f6f2d5513bab484a171918887394905deaf8c88510cd8af044476fa0"
+  }
+]

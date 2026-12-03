@@ -1,0 +1,12 @@
+altgraph==0.17.5
+cadquery-ocp-novtk==7.9.3.1.1
+cadquery-ocp-proxy==7.9.3.1.1
+gmsh==4.15.2
+olefile==0.47
+packaging==26.4
+pefile==2024.8.26
+pyinstaller==6.17.0
+pyinstaller-hooks-contrib==2026.10
+pywin32-ctypes==0.2.3
+setuptools==84.2.1
+sldprt2xt==1.2.0

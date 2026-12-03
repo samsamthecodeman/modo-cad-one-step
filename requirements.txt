@@ -1,0 +1,4 @@
+gmsh==4.15.2
+sldprt2xt==1.2.0
+cadquery-ocp-novtk==7.9.3.1.1
+olefile==0.47
