@@ -1,13 +1,13 @@
-# CAD One Step 0.2.1
+# CAD One Step 0.2.2
 
-**0.2.1 fix:** Corrects the file picker's missing argument error, distinguishes cancellation from setup errors, and fixes the panel separator text. Reinstall the updated kit and restart Modo.
+**0.2.2:** Adds a **CAD One Step** entry to the top menu bar, with **Open Tool...** and **Import CAD and Clean...**. The 0.2.1 file-picker fix is included. Reinstall the updated kit and restart Modo.
 
 Free, offline CAD import for **Modo 17.1 on Windows x64**. Uses a bundled Open CASCADE/Gmsh engine and an experimental open-source SolidWorks reader. No Modo 801, Python installation, paid CAD plug-in, subscription or cloud conversion is required.
 
 **Downloads:**
-[Modo kit (.lpk)](https://github.com/samsamthecodeman/modo-cad-one-step/releases/latest/download/CADOneStep-0.2.1.lpk) |
-[Portable ZIP](https://github.com/samsamthecodeman/modo-cad-one-step/releases/latest/download/CADOneStep-0.2.1.zip) |
-[Source ZIP](https://github.com/samsamthecodeman/modo-cad-one-step/releases/latest/download/CADOneStep-0.2.1-source.zip)
+[Modo kit (.lpk)](https://github.com/samsamthecodeman/modo-cad-one-step/releases/latest/download/CADOneStep-0.2.2.lpk) |
+[Portable ZIP](https://github.com/samsamthecodeman/modo-cad-one-step/releases/latest/download/CADOneStep-0.2.2.zip) |
+[Source ZIP](https://github.com/samsamthecodeman/modo-cad-one-step/releases/latest/download/CADOneStep-0.2.2-source.zip)
 
 ## Contents
 
@@ -55,13 +55,13 @@ The kit includes an Open CASCADE/Gmsh engine and an experimental open-source Sol
 
 ### Option A: Install the .lpk file (recommended)
 
-1. Download `CADOneStep-0.2.1.lpk`.
+1. Download `CADOneStep-0.2.2.lpk`.
 2. Drag the file onto the Modo window.
 3. Restart Modo when Modo asks you to.
 
 ### Option B: Install manually from the ZIP file
 
-1. Download `CADOneStep-0.2.1.zip`.
+1. Download `CADOneStep-0.2.2.zip`.
 2. Extract the ZIP file.
 3. Copy the complete `CADOneStep` folder into `%APPDATA%\Luxology\Kits`.
    Copy the `engine` folder with it.
@@ -70,9 +70,11 @@ The kit includes an Open CASCADE/Gmsh engine and an experimental open-source Sol
 
 ## Import a CAD file
 
-1. In the Modo command entry, run `cadOneStep.open`.
+1. Choose **CAD One Step > Open Tool...** from Modo's top menu bar, after the built-in menus.
 2. Click **Import CAD and Clean...**.
 3. Select a `.step`, `.stp`, `.sldprt`, or `.sldasm` file.
+
+For direct access, choose **CAD One Step > Import CAD and Clean...**. You can also run `cadOneStep.open` from Modo's command entry.
 
 ### Use a keyboard shortcut (optional)
 
@@ -247,7 +249,7 @@ Reports are in these folders:
 ## Build from source
 
 The kit includes `SOURCE.zip` and the license notices.
-`CADOneStep-0.2.1-source.zip` contains the application source, the vendored reader source, and the build scripts.
+`CADOneStep-0.2.2-source.zip` contains the application source, the vendored reader source, and the build scripts.
 For dependency versions, licenses, and source links, see [THIRD_PARTY.md](THIRD_PARTY.md).
 
 **Requirements:** Windows x64 and Python 3.13.4.
