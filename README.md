@@ -1,6 +1,6 @@
 # CAD One Step 0.2.0
 
-CAD One Step lets you bring CAD models, such as STEP files and SolidWorks parts, into Modo. It turns the models into clean, easy-to-edit meshes made mostly of four-sided shapes. It is free, and it works without an internet connection. You do not need to buy any extra CAD software.
+Free, offline CAD import for **Modo 17.1 on Windows x64**. Uses a bundled Open CASCADE/Gmsh engine and an experimental open-source SolidWorks reader. No Modo 801, Python installation, paid CAD plug-in, subscription or cloud conversion is required.
 
 **Downloads:**
 [Modo kit (.lpk)](https://github.com/samsamthecodeman/modo-cad-one-step/releases/latest/download/CADOneStep-0.2.0.lpk) |
